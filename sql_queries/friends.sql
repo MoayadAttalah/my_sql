@@ -1,4 +1,6 @@
-
+drop DATABASE if EXISTS friendship;
+CREATE DATABASE IF NOT EXISTS friendship;
+use friendship;
 CREATE TABLE users (
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   first_name VARCHAR(50) NOT NULL,
